@@ -53,20 +53,26 @@ footer{padding:24px 0;color:var(--mute);font-size:14px}
 <button onclick="go('kurulum')">Uygulamayı indir</button><button class="g" onclick="go('nasil')">Nasıl çalışır</button>
 </div><div class="track" aria-hidden="true"><div class="bot"></div></div></div>
 <section id="nasil"><div class="w"><h2>Nasıl çalışır</h2><ol>
-<li>Mesai bitince robot şarj istasyonundan çıkar ve siyah çizgileri izler.</li>
-<li>Yol boyunca gaz kaçağı ve yere düşen eşya arar.</li>
-<li>Sorun bulursa telefonunuza bildirim gönderir.</li>
-<li>Turu bitince şarj istasyonuna döner.</li>
+<li>Patron, uygulamadan robotun çalışacağı saatleri seçer. Örneğin mesai 08.00–20.00 ise devriye 20.01 ile 07.59 arasında yapılır.</li>
+<li>Saat gelince robot şarj istasyonundan kendiliğinden çıkar.</li>
+<li>Yerdeki siyah çizgileri izleyerek belirlenen yolu dolaşır.</li>
+<li>Yol boyunca gaz kaçağı belirtisi ve yere düşmüş eşya arar.</li>
+<li>Bir sorun bulursa telefonunuza bildirim gönderir, siz de uzaktan haberdar olursunuz.</li>
+<li>Turu bitince şarj istasyonuna döner ve sonraki devriyeye hazırlanır.</li>
 </ol></div></section>
 <section id="ozellik" class="t"><div class="w"><h2>Özellikler</h2><dl>
-<div><dt>Gaz kontrolü</dt><dd>Gaz sensörü kaçak belirtisini arar.</dd></div>
-<div><dt>Düşen eşya tespiti</dt><dd>Yolda olmaması gereken nesneleri bildirir.</dd></div>
-<div><dt>Uzaktan takip</dt><dd>Kilometrelerce uzaktan robotun durumunu görürsünüz.</dd></div>
+<div><dt>Saatleri siz belirlersiniz</dt><dd>Devriye saat aralığını telefondaki uygulamadan seçersiniz. Her gün elle başlatmanız gerekmez.</dd></div>
+<div><dt>Çizgi izleme</dt><dd>Yere çekilen siyah çizgileri takip eder. Yolu çizgilerle siz belirlersiniz.</dd></div>
+<div><dt>Gaz kontrolü</dt><dd>Üzerindeki gaz sensörü devriye sırasında kaçak belirtisi arar.</dd></div>
+<div><dt>Düşen eşya tespiti</dt><dd>Yolda olmaması gereken nesneleri fark edip size bildirir.</dd></div>
+<div><dt>Telefona bildirim</dt><dd>Fabrikada olmasanız da bir sorun olduğunda haber alırsınız.</dd></div>
+<div><dt>Uzaktan takip</dt><dd>Robotun durumunu kilometrelerce uzaktan görürsünüz.</dd></div>
+<div><dt>Şarja dönüş</dt><dd>İşi bitince şarj istasyonuna kendisi gider.</dd></div>
 </dl></div></section>
 <section id="kurulum"><div class="w"><h2>Telefona kurulum</h2>
 <div class="tabs"><button aria-pressed="true" data-t="a">Android</button> <button aria-pressed="false" data-t="i">iPhone</button></div>
-<ol id="a"><li>Siteyi Chrome ile açın.</li><li>Sağ üstteki üç noktaya dokunun.</li><li>“Ana ekrana ekle” seçeneğini seçin.</li></ol>
-<ol id="i" hidden><li>Siteyi Safari ile açın.</li><li>Paylaş simgesine dokunun.</li><li>“Ana Ekrana Ekle” seçeneğini seçin.</li></ol>
+<ol id="a"><li>Telefonunuzda Chrome uygulamasını açın.</li><li>Adres çubuğuna bu sitenin adresini yazıp siteyi açın.</li><li>Sağ üstteki üç noktaya (⋮) dokunun.</li><li>Açılan listeden “Ana ekrana ekle” ya da “Uygulamayı yükle” seçeneğine dokunun.</li><li>Çıkan pencerede “Ekle” ya da “Yükle” deyin.</li><li>Ana ekranınızda oluşan RoboDevriye simgesine dokunarak açın.</li></ol>
+<ol id="i" hidden><li>Telefonunuzda Safari uygulamasını açın.</li><li>Adres çubuğuna bu sitenin adresini yazıp siteyi açın.</li><li>Paylaş simgesine (yukarı oklu kare) dokunun.</li><li>Listeyi kaydırıp “Ana Ekrana Ekle” seçeneğine dokunun.</li><li>Sağ üstten “Ekle” deyin.</li><li>Ana ekranınızda oluşan RoboDevriye simgesine dokunarak açın.</li></ol>
 </div></section>
 <footer><div class="w">RoboDevriye proje sitesi, 2026</div></footer>
 <dialog id="d"><h2>Giriş henüz hazır değil</h2><p>Hesaplar, sunucu kurulduktan sonra açılacak.</p><button onclick="this.closest('dialog').close()">Kapat</button></dialog>
